@@ -13,6 +13,7 @@ pyautogui.dragTo(2208, 12, duration=1.0, button='left')  # Drag for 1 second
 # Step 3: Copy the selected text to the clipboard
 pyautogui.hotkey('ctrl', 'c')
 time.sleep(1)  # Wait for 1 second to ensure the copy command is completed
+pyautogui.click(1994, 281)  # Click to ensure the copy command is executed
 
 # Step 4: Retrieve the text from the clipboard and store it in a variable
 text = pyperclip.paste()
