@@ -1,48 +1,21 @@
-﻿# 🤖 Auto Reply AI Chatbot
+﻿# Auto Reply AI Chatbot
 
-An AI-powered chatbot that automatically reads chat messages from the screen, analyzes the conversation, and generates human-like replies using Google's Gemini API.
+An AI-powered desktop chatbot that automatically captures chat messages from the screen, analyzes the conversation, and generates context-aware responses using the Google Gemini API.
 
-## 🚀 Features
+## Features
 
-- 📋 Automatically copies chat messages from the screen
-- 🖱️ Uses PyAutoGUI for desktop automation
-- 🧠 Generates intelligent replies with Gemini AI
-- 💬 Responds in a natural conversational style
-- 🔒 Supports storing API keys securely using a `.env` file
+* Automatically captures chat messages from the desktop.
+* Uses desktop automation with PyAutoGUI.
+* Generates AI-powered replies using the Google Gemini API.
+* Produces natural, context-aware responses.
+* Supports secure API key management with a `.env` file.
+* Modular and easy to extend.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-- Python
-- PyAutoGUI
-- Pyperclip
-- Google Gemini API
-- python-dotenv
+* Python
+* PyAutoGUI
+* Pyperclip
+* Google Gemini API
+* python-dotenv
 
-## 📦 Installation
-
-```bash
-git clone https://github.com/your-username/Auto-Reply-AI-Chatbot.git
-cd Auto-Reply-AI-Chatbot
-
-pip install -r requirements.txt
-```
-
-Create a `.env` file:
-
-```env
-GEMINI_API_KEY=your_api_key_here
-```
-
-Run the chatbot:
-
-```bash
-python 03_bot.py
-```
-
-## 📌 Status
-
-🚧 This project is currently under development. More features and improvements will be added soon.
-
-## 📄 License
-
-This project is for learning and educational purposes.
